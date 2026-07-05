@@ -1,0 +1,12 @@
+used in state anagement
+
+
+
+>>> npm create vite .
+    npm i
+    empty app.jsxn and write rafce
+    npm i @reduxjs/toolkit
+    npm i react-redux
+    
+
+    
